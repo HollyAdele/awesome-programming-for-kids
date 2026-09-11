@@ -41,3 +41,4 @@ A curated list of awesome resources for teaching kids programming.
 * [Sphereo](https://sphero.com/products/mini-at-home-learning-kit) - A spherical robot that can be programmed with a block-programming language in a companion app.
 * [KODU Game Lab](https://www.kodugamelab.com/) - Kodu lets kids create 3D games on the PC and Xbox via a simple visual programming language.
 * [CodeKidz](https://codekidz.ai/) - Learn through AI tutor and gamified content, including python, javascript, c/c++, game development, machine learning, generative ai, and more.
+* [AIQ](https://aiq.ph) - A free, gamified web app that teaches AI literacy for ages 5-18, adapting its lessons, mascots, and gamification to four age bands. Focuses on how AI actually works and its limits, not just how to use it. Curriculum and teacher guides are open source under CC BY 4.0.
