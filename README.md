@@ -21,6 +21,7 @@ A curated list of awesome resources for teaching kids programming.
 * [Cargo Bot](https://itunes.apple.com/us/app/cargo-bot/id519690804?mt=8) - iPad app to solve problems with constraints using commands, loops, conditional statements. More difficult puzzles than Lightbot.
 * [Python Turtle](https://github.com/PythonTurtle/PythonTurtle) original (1986-2021) simple 'Python-Turtle' model.
 * [Code Monkey](https://app.codemonkey.com/users/sign_up/student/age) - more graphics to learn Python type of code. ( Not-free for advanced levels )
+* [Scratchpad for iPhone & iPad](https://scratchpad.bots.partners/) - A free, unofficial port of the Scratch 3 editor to iPhone and iPad. Works offline and puts arrow keys on the screen for keyboard games.
 
 
 ## Upper Elementary
