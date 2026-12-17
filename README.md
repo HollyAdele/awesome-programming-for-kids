@@ -42,3 +42,4 @@ A curated list of awesome resources for teaching kids programming.
 * [KODU Game Lab](https://www.kodugamelab.com/) - Kodu lets kids create 3D games on the PC and Xbox via a simple visual programming language.
 * [CodeKidz](https://codekidz.ai/) - Learn through AI tutor and gamified content, including python, javascript, c/c++, game development, machine learning, generative ai, and more.
 * [Omar and Nabeeh's World](https://omar-nabeeh.pages.dev/) - Free interactive Arabic lessons that teach kids Python with a friendly robot, plus online safety and life skills. No sign-up, no ads, works offline.
+* [Code Quest](https://airbotix.ai/products/code-quest) - A free 3D puzzle game where kids program a hero through each level. Junior mode uses arrow blocks with read-aloud tasks for ages 4+, and Classic mode has kids type real Python from about age 10. Runs in the browser without sign-up, also on iOS and Android.
