@@ -5,6 +5,7 @@ A curated list of awesome resources for teaching kids programming.
 * [Pre-Literate](#pre-literate)
 * [Lower Elementary](#lower-elementary)
 * [Upper Elementary](#upper-elementary)
+* [Middle and High School](#middle-and-high-school)
 
 ## Pre-Literate
 * [Scratch Jr.](https://www.scratchjr.org/) - An app that teaches young kids how to visually code interactive stories and games. A simplified version of the Scratch website, for a tablet. 
@@ -42,3 +43,6 @@ A curated list of awesome resources for teaching kids programming.
 * [KODU Game Lab](https://www.kodugamelab.com/) - Kodu lets kids create 3D games on the PC and Xbox via a simple visual programming language.
 * [CodeKidz](https://codekidz.ai/) - Learn through AI tutor and gamified content, including python, javascript, c/c++, game development, machine learning, generative ai, and more.
 * [Omar and Nabeeh's World](https://omar-nabeeh.pages.dev/) - Free interactive Arabic lessons that teach kids Python with a friendly robot, plus online safety and life skills. No sign-up, no ads, works offline.
+
+## Middle and High School
+* [Agent Games](https://agentgames.io/lessons) - Free Python lessons and exercises that run in the browser, plus strategy games where students write a bot and watch it compete. Lessons open without an account.
